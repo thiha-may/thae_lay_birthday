@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff1f5">
+  <meta name="description" content="A little birthday surprise made with love for Aye Chan May.">
+  <title>သဲလေးအတွက် လက်ဆောင်မွန် ♡</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Elegant display fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- Opening screen: visitors click to reveal the birthday experience. -->
+  <section id="welcome" class="welcome-screen" aria-label="Birthday surprise welcome">
+    <div class="welcome-card">
+      <div class="tiny-label"><span></span> A LITTLE SURPRISE FOR YOU <span></span></div>
+      <div class="envelope-wrap" aria-hidden="true">
+        <div class="envelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-heart"><i class="bi bi-heart-fill"></i></div>
+          <div class="letter-peek">A little note<br>for you</div>
+        </div>
+      </div>
+      <p class="script-line">To someone truly special</p>
+      <h1>သဲလေးအတွက် မောင့်လက်ဆောင်</h1>
+      <p class="welcome-copy">အချစ်များဖြင့် ပြုလုပ်သည်<br class="d-none d-sm-block"> just to celebrate you.</p>
+      <button id="openSurprise" class="btn-love" type="button">
+        Open your birthday surprise <i class="bi bi-arrow-right-short"></i>
+      </button>
+      <div class="welcome-foot"><i class="bi bi-stars"></i> Made with love, just for you <i class="bi bi-stars"></i></div>
+    </div>
+    <div class="scroll-hint"><span></span> A moment made for you</div>
+  </section>
+
+  <!-- Main birthday page, revealed by the opening button. -->
+  <main id="birthdayPage" class="birthday-page" hidden>
+    <nav class="navbar navbar-expand-lg love-nav">
+      <div class="container">
+        <a class="navbar-brand" href="#home">for <span>Aye Chan May</span> <i class="bi bi-heart-fill"></i></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#letter">A letter</a></li>
+            <li class="nav-item"><a class="nav-link" href="#wishes">My wishes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#forever">Always</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+      <div class="hero-glow"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="hero-copy reveal">
+              <div class="eyebrow"><span class="eyebrow-line"></span> 22 JANUARY 1995 <span class="eyebrow-line"></span></div>
+              <p class="script-line">Today is all about you</p>
+              <h2>Happy Birthday,<br><em>my beautiful</em><br><span>Thae Lay</span></h2>
+              <p class="hero-description">The world became a little brighter on the day you were born. Today, I hope you feel as loved and wonderful as you truly are.</p>
+              <a class="text-link" href="#letter">Read your little love letter <i class="bi bi-arrow-down"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2">
+            <div class="portrait-stage reveal">
+              <div class="portrait-orbit orbit-one"></div>
+              <div class="portrait-orbit orbit-two"></div>
+              <div class="portrait-frame">
+                <img src="assets/photo.jpg" alt="Aye Chan May" class="portrait-img">
+              </div>
+              <div class="photo-note"><i class="bi bi-heart-fill"></i><span>my favourite<br>person</span></div>
+              <span class="float-heart heart-a">💗</span>
+              <span class="float-heart heart-b">💘</span>
+              <span class="sparkle sparkle-a">❤️</span>
+              <span class="sparkle sparkle-b">💕</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-bottom"><span>SCROLL TO FEEL THE LOVE</span><i class="bi bi-arrow-down"></i></div>
+      </div>
+    </section>
+
+    <section id="letter" class="letter-section section-pad">
+      <div class="container">
+        <div class="section-kicker">A NOTE FROM MY HEART</div>
+        <div class="letter-card reveal">
+          <div class="letter-stamp"><i class="bi bi-heart-fill"></i></div>
+          <p class="script-line">My dearest Thae Lay,</p>
+          <h3>If I could give you one thing...</h3>
+          <p class="letter-text">I would give you the ability to see yourself through my eyes. Then you would know how special you are, how much your smile means, and how grateful I am to have you in my life.</p>
+          <p class="letter-text">I hope this new chapter brings you peaceful days, brave new adventures, beautiful surprises, and every little thing your heart has been wishing for. May you keep growing, glowing, laughing, and chasing everything that makes you happy.</p>
+          <p class="letter-sign">With all my love, <span>♡</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="wishes" class="wishes-section section-pad">
+      <div class="container">
+        <div class="section-kicker">A FEW THINGS I WISH FOR YOU</div>
+        <h3 class="section-title reveal">May your year be filled with <em>beautiful things.</em></h3>
+        <div class="row g-3 g-md-4 mt-3">
+          <div class="col-6 col-lg-3"><article class="wish-card reveal"><div class="wish-icon"><i class="bi bi-sun"></i></div><h4>Happiness</h4><p>Little moments that make your heart smile.</p></article></div>
+          <div class="col-6 col-lg-3"><article class="wish-card reveal"><div class="wish-icon"><i class="bi bi-flower1"></i></div><h4>Peace</h4><p>Calm days, gentle thoughts, and a light heart.</p></article></div>
+          <div class="col-6 col-lg-3"><article class="wish-card reveal"><div class="wish-icon"><i class="bi bi-stars"></i></div><h4>Success</h4><p>Courage to reach every dream you hold.</p></article></div>
+          <div class="col-6 col-lg-3"><article class="wish-card reveal"><div class="wish-icon"><i class="bi bi-heart"></i></div><h4>Love</h4><p>To feel cherished today and every day.</p></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="forever" class="forever-section">
+      <div class="container text-center reveal">
+        <div class="tiny-label light-label"><span></span> ONE LAST THING <span></span></div>
+        <p class="script-line">To my favourite person</p>
+        <h3>Wherever life takes us,<br><em>I'm always cheering for you.</em></h3>
+        <div class="big-heart"><i class="bi bi-heart-fill"></i></div>
+        <p class="forever-name">Happy birthday, Thae Lay.</p>
+        <p class="forever-sign">I love you. Today, tomorrow, and always. ♡</p>
+        <button id="heartButton" class="heart-button" type="button" aria-label="Send a shower of hearts"><i class="bi bi-heart-fill"></i> Send you a little love</button>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Made with <i class="bi bi-heart-fill"></i> for Aye Chan May · 22 January 1995</p>
+    </footer>
+  </main>
+
+  <div id="heartBurst" class="heart-burst" aria-hidden="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
